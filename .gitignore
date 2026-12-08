@@ -1,0 +1,67 @@
+# ==============================
+# Maven
+# ==============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# ==============================
+# Eclipse / STS
+# ==============================
+.settings/
+.classpath
+.project
+.springBeans
+.factorypath
+.metadata/
+.sts4-cache/
+bin/
+
+# ==============================
+# Java
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# Environment / Security
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.bak
+*.swp
+~$*
